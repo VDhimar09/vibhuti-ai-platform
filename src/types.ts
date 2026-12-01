@@ -43,7 +43,7 @@ export interface ProjectMetric {
   bar?: string;
 }
 
-export type ProjectDashboardId = "pharmachain" | "potential";
+export type ProjectDashboardId = "pharmachain" | "potential" | "operational-ai-hub";
 
 export interface ProjectSummary {
   slug: string;
@@ -113,9 +113,7 @@ export interface ContactPayload {
   message: string;
 }
 
-export type ContactSubmitResult =
-  | { ok: true }
-  | { ok: false; error: string };
+export type ContactSubmitResult = { ok: true } | { ok: false; error: string };
 
 /* ---------- About ---------- */
 

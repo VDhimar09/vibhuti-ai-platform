@@ -7,6 +7,8 @@ import { FeaturedProjectHero } from "@/components/featured-project";
 import {
   pharmaChain,
   pharmaChainCaseStudy,
+  operationalAiHub,
+  operationalAiHubCaseStudy,
   potential,
   potentialCaseStudy,
 } from "@/content/projects";
@@ -104,6 +106,23 @@ function Projects() {
         />
       </Section>
 
+      {/* ---------------- Operational AI Hub ---------------- */}
+
+      <Section className="!pt-0">
+        <FeaturedProjectHero
+          project={operationalAiHub}
+          heading={
+            <>
+              Operational <span className="italic gradient-text">AI Hub</span>
+            </>
+          }
+        />
+        <CaseStudyLink
+          to="/projects/operational-ai-hub"
+          role={operationalAiHubCaseStudy.myRole}
+          tone="rose"
+        />
+      </Section>
 
       <Section className="!pt-0">
         <Link
@@ -123,7 +142,7 @@ function CaseStudyLink({
   role,
   tone,
 }: {
-  to: "/projects/potential" | "/projects/pharmachain";
+  to: "/projects/potential" | "/projects/pharmachain" | "/projects/operational-ai-hub";
   role: string;
   tone: "rose" | "lavender" | "sage";
 }) {
